@@ -31,7 +31,7 @@ export default async function Home() {
           </p>
           <h1 className="mt-1 text-3xl font-bold">Warung Mie Pedes Jontor</h1>
           <p className="mt-1 text-sm text-neutral-600">
-            Mie pedas dengan level yang bikin keringetan.
+                       Mie pedas dengan level yang bikin keringetan. Buka setiap hari, 10.00 sampai 22.00 WIB.
           </p>
         </header>
 
